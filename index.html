@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ReUseHub</title>
+<meta name="description" content="ReUseHub: a campus platform to list, search, reserve and collect leftover project materials.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Poppins:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="mast"><div class="wrap">
+  <div class="strip"><span>Campus Community · Swap Season</span><span class="mid">Leftovers in. Projects out.</span><span>Prototype · sample data</span></div>
+  <div class="nav">
+    <button class="logo" id="logo" aria-label="ReUseHub home">ReUse<b>Hub</b></button>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navbox">Menu</button>
+    <div class="navbox" id="navbox">
+      <nav class="links" aria-label="Main">
+        <a href="#home" data-nav="home">Home</a>
+        <a href="#browse" data-nav="browse">Browse</a>
+        <a href="#list" data-nav="list">List material</a>
+        <a href="#reservations" data-nav="reservations">My reservations</a>
+        <a href="#about" data-nav="about">About</a>
+      </nav>
+      <div class="role" role="group" aria-label="Acting as">
+        <button type="button" data-role="lister" aria-pressed="false">Lister</button>
+        <button type="button" data-role="seeker" aria-pressed="true">Seeker</button>
+      </div>
+    </div>
+  </div>
+</div></div>
+
+<main class="wrap" id="main" tabindex="-1"></main>
+
+<div class="wrap"><footer>
+  <span>ReUseHub · Team CODENOVA · SDG 12 Responsible Consumption and Production</span>
+  <span>Student prototype. No login yet, all listings are sample data. <button type="button" id="resetBtn">Reset demo data</button></span>
+</footer></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="scrim" id="welcome" role="dialog" aria-modal="true" aria-labelledby="wTitle" hidden>
+  <div class="modal">
+    <button class="x" id="wClose" aria-label="Close welcome">×</button>
+    <span class="tag">Welcome to ReUseHub</span>
+    <h2 id="wTitle">Got leftovers, or <em>need materials?</em></h2>
+    <p class="l">Tell us what brings you here and we will take you to the right shelf. You can switch any time from the top bar.</p>
+    <div class="roles">
+      <button class="rc a" type="button" data-pick="lister" aria-pressed="true"><b>I have leftovers</b><span>List cardboard, boards, wires and more from a finished project.</span></button>
+      <button class="rc b" type="button" data-pick="seeker" aria-pressed="false"><b>I need materials</b><span>Search what other teams on campus already have.</span></button>
+    </div>
+    <div class="mrow"><button class="skip" id="wSkip" type="button">Just browsing</button><button class="pink" id="wGo" type="button">Continue →</button></div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
